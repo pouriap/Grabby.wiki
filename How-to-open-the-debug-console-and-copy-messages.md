@@ -6,4 +6,4 @@ Alternatively you can go to Firefox's Add-ons page (about:addons) and then click
 
 3- Now the debugger for Grabby will open. Click on the "**console**" tab
 
-5- Go back to the debugging tab and right click on the console output where the messages are being shown and click "**copy all messages**"
+4- Go back to the debugging tab and right click on the console output where the messages are being shown and click "**copy all messages**"
