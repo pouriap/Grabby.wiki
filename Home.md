@@ -1,3 +1,3 @@
 Welcome to the Grabby wiki!
 
-(Coming soon...)
+Choose a page from the right hand side ->
