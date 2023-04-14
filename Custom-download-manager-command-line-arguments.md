@@ -31,3 +31,11 @@
 `-JL --header cookie=[COOKIE] --output [OUTPUT] [URL]`
 
 `--output C:\Users\Grabby\Desktop\[FNAME] [URL]`
+
+**Do not include the executable name in the `Command-line arguments` text box**
+
+### Unsupported placeholders
+
+The `[UFILE]` (list of URLs) and `[CFILE]` (cookie jar) placeholders that were supported by FlashGot are not supported yet.
+
+They will be added in the future.
