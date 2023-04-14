@@ -1,16 +1,14 @@
-### How to set up a custom command line download manager
+## How to set up a custom command line download manager
 
-1- Enter the program's **absolute path** in the `Executable path` text box.
+### 1- Enter the program's <u>absolute path</u> in the `Executable path` text box.
 
-### Examples (for curl):
+**Examples (for curl):**
 
 ```/bin/curl```
 
 ```C:\Program Files\cURL\bin\curl.exe```
-
-
-
-2- Enter the command-line arguments in the `Command-line arguments` text box. You can use the placeholders below inside your command line.
+__
+### 2- Enter the command-line arguments in the `Command-line arguments` text box. You can use the placeholders below inside your command line.
 
 `[URL]`: URL of grabbed link
 
@@ -26,12 +24,13 @@
 
 `[OUTPUT]`: Output path selected via the save-as dialog (includes file name too)
 
-### Examples (for curl):
+**Examples (for curl):**
 
 `-JL --header cookie=[COOKIE] --output [OUTPUT] [URL]`
 
 `--output C:\Users\Grabby\Desktop\[FNAME] [URL]`
-
+\
+\
 **Do not include the executable name in the `Command-line arguments` text box**
 
 ### Unsupported placeholders
